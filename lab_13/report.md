@@ -4,7 +4,7 @@
 Група: КН-41
 
 ## Посилання
-- GitHub: репозиторій `web-programming` (`lab_13`)
+- GitHub: репозиторій [`web-programming` (`lab_13`)](https://github.com/yuhashchuk2023-5767/web-programming/tree/main/lab_13)
 - Angular: локальна перевірка `http://localhost:4200/sensors` (не розгорталося на Render)
 - REST API: локальна перевірка `http://localhost:3000` (не розгорталося на Render)
 
