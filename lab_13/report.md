@@ -5,8 +5,8 @@
 
 ## Посилання
 - GitHub: репозиторій [`web-programming` (`lab_13`)](https://github.com/yuhashchuk2023-5767/web-programming/tree/main/lab_13)
-- Angular: локальна перевірка `http://localhost:4200/sensors` (не розгорталося на Render)
-- REST API: локальна перевірка `http://localhost:3000` (не розгорталося на Render)
+- Angular: локальна перевірка `http://localhost:4200/sensors` 
+- REST API: локальна перевірка `http://localhost:3000` 
 
 ## Реалізовані можливості
 - Серверна частина на Express 5 і Mongoose 9.13.2 з підключенням до MongoDB Atlas (`acoustic_guard`, колекція `sensors`), маршрутами CRUD, пошуку, сортування та агрегацій статистики.
