@@ -68,26 +68,28 @@
 Перевірено збереження даних у колекції sensors бази acoustic_guard у MongoDB Atlas.
 
 ## 6. Розгортання та посилання
-• GitHub: [https://github.com/yuhashchuk2023-5767/web-programming/tree/main/lab_13](https://github.com/yuhashchuk2023-5767/web-programming/tree/main/lab_13)
-• Backend API (Render): [https://acoustic-watch-lab13-api-csph.onrender.com](https://acoustic-watch-lab13-api-csph.onrender.com)
-• Frontend (Render): [https://acoustic-watch-frontend-13-hnw0.onrender.com/sensors](https://acoustic-watch-frontend-13-hnw0.onrender.com/sensors)
+- GitHub: https://github.com/yuhashchuk2023-5767/web-programming/tree/main/lab_13
+
+- Backend API (Render): https://acoustic-watch-lab13-api-csph.onrender.com
+
+- Frontend (Render): https://acoustic-watch-frontend-13-hnw0.onrender.com/sensors
 
 ## 7. Скріншоти
 ### Скріншоти виконання
 
 - **Рис. 1.** Створення сенсора `Demo-13` (Львів, заряд 50%, шум 45 дБ) та перевірка запитів у DevTools Network (`POST /sensors` — `201`, `search` — `200`, `summary` — `200`):
-  ![Створення сенсора Demo-13 та запити в DevTools Network](screenshots/Screenshot1.jpg)
+  [Створення сенсора Demo-13 та запити в DevTools Network](screenshots/Screenshot1.jpg)
 
 - **Рис. 2.** Оновлення (редагування) сенсора `Demo-13` (заряд змінено на 15%) та успішні запити у DevTools Network (`201` / `200`):
-  ![Оновлення сенсора Demo-13 у DevTools Network](screenshots/Screenshot2.jpg)
+  [Оновлення сенсора Demo-13 у DevTools Network](screenshots/Screenshot2.jpg)
 
 - **Рис. 3.** Фільтрація та пошук сенсора `Demo-13` в інтерфейсі «Акустична варта» з перевіркою мережевих запитів (`200`):
-  ![Пошук і фільтрація сенсора Demo-13](screenshots/Screenshot3.jpg)
+  [Пошук і фільтрація сенсора Demo-13](screenshots/Screenshot3.jpg)
 
 - **Рис. 4.** Колекція `sensors` у базі даних `acoustic_guard` на кластері `Cluster0` у MongoDB Atlas (31 документ, 36.86 kB):
-  ![Колекція sensors у MongoDB Atlas](screenshots/Screenshot4.jpg) 
+  [Колекція sensors у MongoDB Atlas](screenshots/Screenshot4.jpg) 
 - **Рис. 5.** Загальний вигляд вебзастосунку «Акустична варта» зі зведеною статистикою (30 сенсорів) та списком записів у таблиці:
-  ![Загальний вигляд вебзастосунку Акустична варта](screenshots/Screenshot5.jpg)
+  [Загальний вигляд вебзастосунку Акустична варта](screenshots/Screenshot5.jpg)
 
 ## 8. Висновок
 У лабораторній роботі №13 реалізовано та перевірено взаємодію клієнта на Angular 21.2 із сервером на Express 5 / Mongoose 9.13.2 та базою даних MongoDB Atlas. Усі основні CRUD-операції, пошук, фільтрація, статистика та серверні тести виконані коректно, мета роботи досягнута.
